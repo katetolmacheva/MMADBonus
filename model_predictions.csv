@@ -1,0 +1,10 @@
+document_id,gold_answer,logreg_pred
+ru-10,LOC,PER
+ru-1000,PER,PER
+ru-1001,PER,PER
+ru-1002,PER,PER
+ru-1003,PER,PER
+ru-1004,PER,PER
+ru-1006,PER,PER
+ru-1011,PER,PER
+ru-1017,PER,PER
